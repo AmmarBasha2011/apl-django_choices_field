@@ -1,0 +1,20 @@
+{
+  "name": "django_choices_field",
+  "package": "django-choices-field",
+  "version": "1.0.0",
+  "title": "مكتبة django_choices_field — مكتبة django_choices_field للغة APL للغة APL",
+  "description": "مكتبة django_choices_field للغة APL. كلمات عربية للغة APL تلف حزمة django_choices_field.",
+  "entry": "django_choices_field_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-choices-field"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_choices_field"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_choices_field"
+}
