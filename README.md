@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة django_choices_field للغة APL
 
 مكتبة django_choices_field للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_choices_field`.
